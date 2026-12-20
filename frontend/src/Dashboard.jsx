@@ -162,24 +162,10 @@ function Dashboard() {
     };
 
     try {
-      const response = await fetch(
-        `http://localhost:9000/api/expenses/${editingId}`,
-        {
-          method: "PATCH",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify(updatedData)
-        }
+      const updatedExpense = await modifyExpense(
+        editingId,
+        updatedData
       );
-
-      const updatedExpense = await response.json();
-
-      if (!response.ok) {
-        throw new Error(
-          updatedExpense.message || "Failed to update expense"
-        );
-      }
 
       setExpenses(previousExpenses =>
         previousExpenses.map(expense =>
@@ -193,7 +179,7 @@ function Dashboard() {
       setName("");
       setAmount("");
       setCategory("Food");
-      setDate("");
+      setDate(getTodayDate());
       setError("");
 
     } catch (err) {
