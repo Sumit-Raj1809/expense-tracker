@@ -20,6 +20,14 @@ The application supports JWT-based authentication, user-specific data access, an
 - Responsive user interface
 - Centralized API error handling
 
+## Live Demo
+
+[Launch Expense Tracker](https://sumitraj-expense.vercel.app)
+
+> The backend is hosted on Render's free tier.
+> The first request after inactivity may take
+> 50 seconds or longer due to cold start.
+
 ## Tech Stack
 
 | Technology | Purpose |
@@ -279,4 +287,4 @@ VITE_API_URL=http://localhost:9000/api
 B.Tech — Computer Science and Engineering  
 Netaji Subhash Engineering College, Kolkata
 
-[GitHub Profile](https://github.com/Sumit-Raj1809)
+[GitHub Profile](https://github.com/Sumit-Raj1809)s
